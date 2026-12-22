@@ -23,7 +23,7 @@ classifiers = [
 requires-python = ">=3.11,<4.0"
 
 dependencies = [
-    "PyGObject>=3.58.1",
+    "PyGObject>=3.58.2",
     "pycairo>=1.29.2",
 ]
 
